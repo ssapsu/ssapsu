@@ -31,7 +31,7 @@ Feel free to explore my repositories, where I share my research, projects, and c
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ssapsu&theme=cobalt" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ssapsu&theme=cobalt&hide_current_streak=true&hide_longest_streak=true&dates=00000000&card_width=300" />
   </a>
 </p>
 
@@ -178,7 +178,3 @@ Feel free to explore my repositories, where I share my research, projects, and c
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ssapsu&theme=nord_bright" width="40%">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ssapsu&theme=nord_bright" width="40%">
 </div>
-</br>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" width="80%">
-</p>
